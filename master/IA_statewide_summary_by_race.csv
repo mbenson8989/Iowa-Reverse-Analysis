@@ -1,0 +1,8 @@
+Race,Dem candidate,Rep candidate,Multiplier m,Offset b,R2,Dem votes,Rep votes,All votes,"Margin (D-R), unofficial",Votes removed (sum of 99 counties),"Removal from offset, votes","Removal from county residuals, votes",Offset share of removal %,Counties zeroed,"Dem votes, injection off","Rep votes, injection off","Margin, injection off (moved D to R)","Margin, removed only (not given to R)",Winner actual,"Winner, injection off","Winner, removed only",Flips,Counties flipped D to R
+U.S. Senate,Josh Turek,Ashley Hinson,33.6537,10.3022,0.3618,688613,631276,1363371,57337,153467,142429,11038,92.8,0,535146,784743,-249597,-96130,D,R,R,Yes,13
+Governor,Rob Sand and Dave Muhlbauer,Zach Lahn and Derek Wulf,33.4902,16.1401,0.3131,759570,608025,1369351,151545,225074,223139,1940,99.1,0,534496,833099,-298603,-73529,D,R,R,Yes,24
+Secretary of State,Ryan Peterman,Paul D. Pate,31.8662,6.7733,0.34,627868,712522,1341608,-84654,99977,93365,6614,93.4,1,527891,812499,-284608,-184631,R,R,R,No,6
+Auditor of State,Taylor Wettach,Chris Cournoyer,36.4519,8.5341,0.3848,668698,660829,1330869,7869,122417,117636,4781,96.1,1,546281,783246,-236965,-114548,D,R,R,Yes,10
+Treasurer of State,John Norwood,Roby Smith,32.7653,8.838,0.3645,657807,665629,1324722,-7822,126248,121825,4421,96.5,1,531559,791877,-260318,-134070,R,R,R,No,10
+Secretary of Agriculture,Chris Jones,Mike Naig,39.5086,4.573,0.3819,631260,702627,1335031,-71367,73422,61542,11878,83.8,8,557838,776049,-218211,-144789,R,R,R,No,5
+Attorney General,Nate Willems,Brenna Bird,36.049,9.4773,0.3498,683177,658090,1342756,25087,138502,130637,7864,94.3,1,544675,796592,-251917,-113415,D,R,R,Yes,10

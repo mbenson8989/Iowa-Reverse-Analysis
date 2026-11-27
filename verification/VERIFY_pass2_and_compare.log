@@ -1,0 +1,16 @@
+senate             m=  33.6537 b= 10.3022 removal=153,467 margin=+57,337 off=-249,597 zeroed=0
+governor           m=  33.4902 b= 16.1401 removal=225,074 margin=+151,545 off=-298,603 zeroed=0
+secretary_of_state m=  31.8662 b=  6.7733 removal=99,977 margin=-84,654 off=-284,608 zeroed=1
+auditor            m=  36.4519 b=  8.5341 removal=122,417 margin=+7,869 off=-236,965 zeroed=1
+treasurer          m=  32.7653 b=  8.8380 removal=126,248 margin=-7,822 off=-260,318 zeroed=1
+agriculture        m=  39.5086 b=  4.5730 removal=73,422 margin=-71,367 off=-218,211 zeroed=8
+attorney_general   m=  36.0490 b=  9.4773 removal=138,502 margin=+25,087 off=-251,917 zeroed=1
+senate {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+governor {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+secretary_of_state {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+auditor {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+treasurer {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+agriculture {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+attorney_general {'counties': 99, 'county_cells': 1782, 'county_mismatches': 0, 'summary_checks': 11, 'summary_mismatches': 0, 'total': 1793, 'mismatches': 0} []
+ALL {'races': 7, 'counties': 99, 'county_race_pairs': 693, 'checks': 12551, 'mismatches': 0} []
+PASS2_COMPARE_OK
